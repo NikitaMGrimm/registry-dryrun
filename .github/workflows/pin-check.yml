@@ -2,7 +2,7 @@
 name: pin-check
 on:
   push:
-    branches: [pin-8f83e5c]
+    branches: [pin-f037744]
 permissions:
   contents: read
 jobs:
